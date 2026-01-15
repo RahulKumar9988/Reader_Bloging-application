@@ -9,7 +9,7 @@
     "@prisma/client": "^5.17.0",
     "@prisma/extension-accelerate": "^1.1.0",
     "@rahulrola/medium-common": "^1.0.2",
-    "hono": "^4.5.0",
+    "hono": "^4.11.4",
     "prisma": "^5.17.0"
   },
   "devDependencies": {
